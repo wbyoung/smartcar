@@ -237,6 +237,8 @@
 # name: test_webhook_update[vehicle_state_all-jaguar_ipace-number][number.jaguar_i_pace_charge_limit]
   StateSnapshot({
     'attributes': ReadOnlyDict({
+      'age': '2025-12-08T01:34:15+00:00',
+      'fetched_at': '2025-12-08T01:34:24.453000+00:00',
       'friendly_name': 'JAGUAR I-PACE Charge Limit',
       'icon': 'mdi:battery-charging-80',
       'max': 100.0,
@@ -250,12 +252,14 @@
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
-    'state': 'unavailable',
+    'state': '100',
   })
 # ---
 # name: test_webhook_update[vehicle_state_all-polestar_2-number][number.polestar_polestar_2_charge_limit]
   StateSnapshot({
     'attributes': ReadOnlyDict({
+      'age': '2026-01-31T19:38:59.310000+00:00',
+      'fetched_at': '2026-02-01T09:25:43.146000+00:00',
       'friendly_name': 'POLESTAR Polestar 2 Charge Limit',
       'icon': 'mdi:battery-charging-80',
       'max': 100.0,
@@ -269,7 +273,7 @@
     'last_changed': <ANY>,
     'last_reported': <ANY>,
     'last_updated': <ANY>,
-    'state': 'unavailable',
+    'state': '90',
   })
 # ---
 # name: test_webhook_update[vehicle_state_all-vw_id_4-number][number.vw_id_4_charge_limit]
